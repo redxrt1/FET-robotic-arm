@@ -40,7 +40,7 @@ Servos in the CAD model:
 
 The circuit board sits on four standoffs inside the base.
 
-To be added in [electrical](electrical): gripper motor, controller board, power supply and wiring diagram.
+To be added in [electrical](electrical): circuit diagram.
 
 ### Software
 To be added in [software](software): control code, setup steps and how to run the arm.
