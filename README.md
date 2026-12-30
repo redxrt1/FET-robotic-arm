@@ -13,12 +13,11 @@ Each word is a separate magnetic block. The arm picks up one block at a time wit
 - Separate base, arm and gripper parts that can be made and replaced on their own
 
 ### Flow
-1. Select the next word block to move
-2. Move the arm to the block
-3. Close the gripper to pick it up
-4. Lift the block and move it to its new place on the platform
-5. Open the gripper to release it
-6. Repeat until all the words are in order
+1. Move the arm to the block
+2. Close the gripper to pick it up
+3. Lift the block and move it to its new place on the platform
+4. Open the gripper to release it
+5. Repeat until all the words are in order
 
 ### Mechanical Design
 | Section | What it does |
@@ -26,7 +25,7 @@ Each word is a separate magnetic block. The arm picks up one block at a time wit
 | [Base](mechanical/base) | Houses the electronics and turns the whole arm |
 | [Robotic arm](<mechanical/robotic arm>) | Forearm, arm and arm head, plus the full assembly |
 | [Gripper](mechanical/gripper) | Holds the word blocks, and joins to the arm with an adapter |
-| [Platform](mechanical/platform) | Artwork for the word blocks |
+| [Platform](mechanical/platform) | To place the word blocks |
 
 ### Electrical Wiring
 Servos in the CAD model:
@@ -38,18 +37,7 @@ Servos in the CAD model:
 | Elbow | Standard size | 1 |
 | Wrist | MG90S micro servo | 1 |
 
-The circuit board sits on four standoffs inside the base.
-
-To be added in [electrical](electrical): circuit diagram.
-
-### Software
-To be added in [software](software): control code, setup steps and how to run the arm.
-
 ### Tools / Software used
 - Onshape: 3D models, assemblies and technical drawings
-- GitHub: file storage and version history
+-
 
-### Documentation
-- [Mechanical Design](mechanical)
-- [Electrical System](electrical)
-- [Software](software)
